@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Каталог товаров</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="page-header">
+    <div class="container">
+      <h1>Каталог товаров</h1>
+      <p>Практическая работа № 5</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="controls" aria-label="Управление каталогом">
+      <label class="control">
+        <span>Поиск по названию</span>
+        <input id="searchInput" type="search" placeholder="Например, наушники" autocomplete="off" />
+      </label>
+
+      <label class="control">
+        <span>Категория</span>
+        <select id="categorySelect">
+          <option value="all">Все</option>
+        </select>
+      </label>
+
+      <label class="control">
+        <span>Сортировка по цене</span>
+        <select id="sortSelect">
+          <option value="asc">По возрастанию</option>
+          <option value="desc">По убыванию</option>
+        </select>
+      </label>
+
+      <button id="resetButton" type="button">Сбросить</button>
+    </section>
+
+    <section>
+      <div id="productList" class="product-grid" aria-live="polite"></div>
+      <p id="emptyState" class="empty-state" hidden>Товары не найдены</p>
+    </section>
+  </main>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
